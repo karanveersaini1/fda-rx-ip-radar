@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-13T22:39:53+00:00",
+ "generated_at": "2026-12-15T03:16:43+00:00",
  "window": {
   "start": "2026-01-01",
-  "end": "2026-12-12"
+  "end": "2026-12-14"
  },
  "stats": {
-  "total_applications": 3200,
+  "total_applications": 3207,
   "new_drugs": 104,
   "biologics": 35,
   "generics": 662,
-  "supplements": 2399,
+  "supplements": 2406,
   "new_drugs_with_patents": 60,
   "median_patent_runway_years": 14.1,
   "max_patent_expiry_year": 2046,
@@ -95,7 +95,7 @@
     "new-drug": 2,
     "biologic": 5,
     "generic": 9,
-    "supplement": 51,
+    "supplement": 64,
     "other": 0
    }
   }
