@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-30T14:54:47+00:00",
+ "generated_at": "2026-12-31T15:06:14+00:00",
  "window": {
   "start": "2026-01-01",
-  "end": "2026-12-29"
+  "end": "2026-12-30"
  },
  "stats": {
-  "total_applications": 3315,
-  "new_drugs": 109,
+  "total_applications": 3316,
+  "new_drugs": 110,
   "biologics": 37,
   "generics": 690,
   "supplements": 2479,
@@ -92,7 +92,7 @@
     "other": 0
    },
    "2026-12": {
-    "new-drug": 7,
+    "new-drug": 8,
     "biologic": 7,
     "generic": 38,
     "supplement": 187,
